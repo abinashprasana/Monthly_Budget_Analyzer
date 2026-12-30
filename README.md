@@ -38,15 +38,17 @@
 
 ```
 Monthly_Budget_Analyzer/
-├── main.py
-├── monthly_budget_data.zip
-├── data/
-│   ├── january.csv
-│   ├── february.csv
-│   └── march.csv
-├── Screenshots/
-│   ├── Expense_Summary_Table.png
-│   └── Monthly_Expense_Chart.png
+├── README.md
+└── Monthly Budget Analyzer/
+    ├── main.py
+    ├── monthly_budget_data.zip
+    ├── data/
+    │   ├── january.csv
+    │   ├── february.csv
+    │   └── march.csv
+    └── Screenshots/
+        ├── Expense_Summary_Table.png
+        └── Monthly_Expense_Chart.png
 ```
 
 ---
@@ -60,6 +62,7 @@ Monthly_Budget_Analyzer/
    ```
 3. 🚀 Run the script:
    ```
+   cd "Monthly Budget Analyzer"
    python main.py
    ```
 
